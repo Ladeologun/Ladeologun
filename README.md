@@ -10,7 +10,7 @@
   </p>
 
   <p align="center">
-    <em>I build resilient applications that stay reliable even on a cold Sunday morning with little or no network connectivity.</em>
+    <em>I build resilient applications that stay reliable on any random cold sunday morning </em>
   </p>
 
 </div>
